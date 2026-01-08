@@ -95,3 +95,7 @@ It is knowing the system holds—when you cannot.*
 ```
 
 ---
+## Citation & Canonical Reference
+
+For formal citation and canonical metadata, see  
+[canonical_citation.md](../canonical_citation.md).
