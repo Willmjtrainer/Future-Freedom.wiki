@@ -77,11 +77,11 @@ This difference compounds over time.
 
 The following articles explore how language—especially the use of “special needs”—impacts expectations, access, and long-term outcomes:
 
-- [Why “Special Needs” Limits Futures](../articles/why-special-needs-limits-futures.md)
-- [Language Is Infrastructure](../articles/language-is-infrastructure.md)
-- [Labels That Linger](../articles/labels-that-linger.md)
-- [Beyond Special Needs](../articles/beyond-special-needs.md)
-- [Words That Build Futures](../articles/words-that-build-futures.md)
+- [Why “Special Needs” Limits Futures](../articles/the-label-that-shrinks-the-horizon.md)
+- [When Kind Words Trigger Low Expectations](../articles/when-kind-words-trigger-low-expectations.md)
+- [Labels That Linger](../articles/words-become-files-files-become-futures.md)
+- [From Advocacy to Architecture](../articles/from-advocacy-to-architecture.md)
+- [Language Protects Dignity](../articles/say-this-instead.md)
 
 ---
 
