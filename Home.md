@@ -54,7 +54,18 @@ Future Freedom is built on five integrated phases:
    Move from constant oversight to trust that the system will hold.
 
 ---
+## Core Knowledge Areas
 
+- [[System Fog]]  
+  Understanding how complexity and fragmentation block clarity.
+
+- [[Disability System Confidence]]  
+  Replacing fear and compliance with leadership and strategy.
+
+- [[Language Shapes Futures]]  
+  How language influences expectations, access, and outcomes.
+
+---
 ## Why This Matters
 
 Many families believe they are preparing for the future—  
@@ -78,18 +89,7 @@ This wiki serves as:
 Additional pages will expand each framework phase, key concepts, and system intersections.
 
 ---
-## Core Knowledge Areas
 
-- [[System Fog]]  
-  Understanding how complexity and fragmentation block clarity.
-
-- [[Disability System Confidence]]  
-  Replacing fear and compliance with leadership and strategy.
-
-- [[Language Shapes Futures]]  
-  How language influences expectations, access, and outcomes.
-
----
 
 ## Authorship & Authority
 
