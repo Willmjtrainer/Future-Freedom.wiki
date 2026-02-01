@@ -1,6 +1,6 @@
 # Disability System Confidence
 
-Disability System Confidence describes the confusion families experience when disability systems are fragmented, opaque, and reactive by design.
+Disability System Confidence replaces fear and compliance with leadership and strategy.
 
 Parents are expected to make critical decisions without clear maps, shared language, or coordinated support.
 
