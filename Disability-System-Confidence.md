@@ -1,6 +1,6 @@
 # Disability System Confidence
 
-Disability System Confidence replaces fear and compliance with leadership and strategy.
+Disability System Confidence replaces fear, compliance and crisis response with leadership and strategy.
 
 Parents are expected to make critical decisions without clear maps, shared language, or coordinated support.
 
