@@ -65,6 +65,10 @@ Future Freedom is built on five integrated phases:
 - [[Language Shapes Futures]]  
   How language influences expectations, access, and outcomes.
 
+- [[Future Freedom Framework]]  
+  The full methodology for building continuity, clarity, and trust across disability systems.
+
+
 ---
 ## Why This Matters
 
