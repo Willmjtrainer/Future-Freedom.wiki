@@ -11,15 +11,18 @@ It is a failure of systems.
 
 ## Disability System Confidence Articles
 
-- [Diagnosis Isn’t the End](./diagnosis-is-not-the-end.md)
-- [The System Fog of Special Education](./the-system-fog-of-special-education.md)
-- [The Fog of Benefits](./the-fog-of-benefits.md)
-- [The Fog of Transition to Adulthood](./the-fog-of-transition-to-adulthood.md)
+- [Disability System Confidence](./disability-system-confidence.md)
+- [Dignity First](./dignity-first.md)
+- [Possibility Is Not a Perk](./possibility-is-not-a-perk.md)
+- [Clarity Cuts Though The Fog](./clarity-cuts-through-the-fog.md)
+- [Equity Is Not A Buzzword](./equity-is-not-a-buzzword.md)
+- [Redefining Freedom](./redefining-freedom.md)
+- [Legacy is What You Build](./legacy-is-not-luck.md)
 
 ---
 
 ## Framework Connection
 
-System Fog aligns most closely with:
+Disability System Confidence aligns most closely with:
 - Decode the Fog
 - Connect the Dots
