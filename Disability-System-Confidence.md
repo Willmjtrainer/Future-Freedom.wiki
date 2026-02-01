@@ -1,6 +1,6 @@
 # Disability System Confidence
 
-**Disability System Confidence** is the ability for families to navigate complex disability systems with clarity, strategy, and self-trust—without fear, crisis, or constant vigilance.
+**Disability System Confidence** is the ability for families to navigate complex disability systems with clarity, strategy, and self-trust without fear, crisis, or constant vigilance.
 
 It is not about knowing every rule.
 It is about understanding how systems behave, how decisions compound over time, and how to lead instead of react.
