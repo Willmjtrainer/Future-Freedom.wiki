@@ -78,6 +78,18 @@ This wiki serves as:
 Additional pages will expand each framework phase, key concepts, and system intersections.
 
 ---
+## Core Knowledge Areas
+
+- [[System Fog]]  
+  Understanding how complexity and fragmentation block clarity.
+
+- [[Disability System Confidence]]  
+  Replacing fear and compliance with leadership and strategy.
+
+- [[Language Shapes Futures]]  
+  How language influences expectations, access, and outcomes.
+
+---
 
 ## Authorship & Authority
 
