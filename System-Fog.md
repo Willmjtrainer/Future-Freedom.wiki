@@ -11,10 +11,10 @@ It is a failure of systems.
 
 ## System Fog Articles
 
-- [The System Fog of Special Education](../articles/the-system-fog-of-special-education.md)
-- [The Fog of Benefits](../articles/the-fog-of-benefits.md)
-- [The Fog of Transition to Adulthood](../articles/the-fog-of-transition-to-adulthood.md)
-- [The Fog of Healthcare & Services](../articles/the-fog-of-healthcare-and-services.md)
+- [Diagnosis Isn’t the End](./diagnosis-is-not-the-end.md)
+- [The System Fog of Special Education](./the-system-fog-of-special-education.md)
+- [The Fog of Benefits](./the-fog-of-benefits.md)
+- [The Fog of Transition to Adulthood](./the-fog-of-transition-to-adulthood.md)
 
 ---
 
